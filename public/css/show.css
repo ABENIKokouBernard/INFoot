@@ -1,0 +1,83 @@
+.equipes {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+    gap: 20px;
+    padding: 20px;
+    margin-left: 400px;
+    /*margin-right: 400px;*/
+}
+
+.card a{
+    padding: 10px;
+    text-decoration: none;
+}
+
+.card button{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.player h2{
+    font-size: 32px;
+    color: #333;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 110px;
+    font-weight: bold;
+}
+
+.player-info {
+    text-align: center;
+    margin-left: 110px;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr
+}
+
+a{
+    text-decoration: none;
+    color: #007bff;
+}
+
+.player-info img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.statut{
+    text-align: center;
+    margin-left: 110px;
+}
+
+.ajout{
+    text-decoration: none;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 110px;
+}
+
+.delete button{
+    background-color: white;
+    color: black;
+    border: 1px solid red;
+    margin-left: 6px;
+}
+
+.delete button:hover{
+    background-color: red;
+    color: white;
+}
+
+.update button{
+    background-color: white;
+    color: black;
+    border: 1px solid green;
+}
+
+.update button:hover{
+    background-color: green;
+    color: white;
+}

@@ -1,0 +1,65 @@
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    font-family: sans-serif;
+}
+
+label {
+    display: block;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Champ requis mais vide ou invalide */
+input:required:invalid,
+textarea:required:invalid,
+select:required:invalid {
+    border-color: #e74c3c;
+    background-color: #fff6f6;
+}
+
+/* Champ valide */
+input:valid,
+textarea:valid,
+select:valid {
+    border-color: #2ecc71;
+    background-color: #f6fff6;
+}
+
+input:required:invalid+.error-msg::before {
+    content: "⚠ Veuillez remplir ce champ correctement.";
+    color: #e74c3c;
+    font-size: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #374E9C;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.alert {
+    margin-left: 350px;
+}

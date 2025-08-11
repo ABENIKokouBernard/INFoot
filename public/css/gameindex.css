@@ -1,0 +1,53 @@
+h2{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.match-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.1);
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.match-card img {
+    width: 20px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.match-card span {
+    font-size: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.match-list {
+    display: grid;
+    grid-template-columns: 6fr 6fr 6fr;
+    gap: 10px;
+    padding: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.date {
+    font-size: 10px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.voir-plus {
+    text-align: center;
+    margin-top: 20px;
+}
+.voir-plus a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 20px;
+    color: #007bff;
+}

@@ -1,0 +1,45 @@
+h1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.alert{
+    color: red;
+    margin-left: 500px;
+}
+
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    font-family: sans-serif;
+}
+
+label {
+    display: block;
+    margin-bottom: -18px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 3px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.button button {
+    width: 100%;
+    padding: 10px;
+    background-color: #374E9C;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
